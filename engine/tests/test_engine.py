@@ -82,3 +82,29 @@ def test_missing_product_gives_a_warning(snapshot, cases):
     result = recommend(Snapshot(data), cases["B"]["answers"], cases["B"]["concerns"])
     assert result.warnings == ["No suitable product for the sunscreen step."]
     assert result.excluded["mineral_spf"] == ["Not currently available."]
+
+
+def test_two_concerns_get_one_merged_routine(snapshot, cases):
+    answers = {
+        **cases["B"]["answers"],
+        "dh1": ["dh1a"],
+        "dh2": ["dh2e"],
+        "dh3": ["dh3a"],
+        "dh4": ["dh4a"],
+        "dh5": ["dh5a"],
+        "dh7": ["dh7d"],
+        "dh8": ["dh8e"],
+        "dh9": ["dh9a"],
+        "dh10": ["dh10a"],
+    }
+    result = recommend(snapshot, answers, ["hyperpigmentation", "dehydration"])
+    assert result.template == "hyperpigmentation_routine+dehydration_routine"
+    assert [step.step for step in result.routine] == [
+        "cleanser",
+        "hydrating_serum",
+        "treatment_serum",
+        "moisturiser",
+        "sunscreen",
+    ]
+    assert all(step.pick is not None for step in result.routine)
+    assert result.warnings == []

@@ -31,6 +31,17 @@ def test_every_admin_list_and_add_page_loads(admin_client):
 
 
 @pytest.mark.django_db
+def test_every_change_page_loads_with_real_data(admin_client, seeded):
+    for model in our_models():
+        label, name = model._meta.app_label, model._meta.model_name
+        obj = model.objects.first()
+        if obj is None:
+            continue
+        response = admin_client.get(reverse(f"admin:{label}_{name}_change", args=[obj.pk]))
+        assert response.status_code == 200, model.__name__
+
+
+@pytest.mark.django_db
 def test_migrations_are_up_to_date():
     # Fails if a model was changed without running makemigrations.
     call_command("makemigrations", "--check", "--dry-run")

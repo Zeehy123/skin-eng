@@ -7,6 +7,10 @@ from apps.common.validators import validate_condition
 from apps.knowledge.models import Concern
 
 
+class QuizLockedError(Exception):
+    """Someone tried to change a quiz that is no longer a draft."""
+
+
 class Quiz(models.Model):
     class Kind(models.TextChoices):
         PROFILE = "profile", "Profile (asked once per session)"
@@ -37,7 +41,6 @@ class Quiz(models.Model):
                     Q(kind="concern", concern__isnull=False)
                     | (~Q(kind="concern") & Q(concern__isnull=True))
                 ),
-                # | is OR, & is AND, ~ is NOT.
                 name="quiz_concern_only_for_concern_kind",
                 violation_error_message=(
                     "A concern quiz needs a concern; other kinds must not have one."
@@ -48,8 +51,50 @@ class Quiz(models.Model):
     def __str__(self):
         return f"{self.code} ({self.status})"
 
+    @property
+    def is_draft(self):
+        return self.status == self.Status.DRAFT
 
-class Question(models.Model):
+    def save(self, *args, **kwargs):
+        """A quiz that is no longer a draft is frozen. Only its status may change."""
+        if self.pk:
+            old = Quiz.objects.filter(pk=self.pk).values_list("status", flat=True).first()
+            fields = kwargs.get("update_fields")
+            status_only = fields is not None and set(fields) <= {"status"}
+            if old and old != self.Status.DRAFT and not status_only:
+                raise QuizLockedError(f"{self.code} is {old}; make a new draft to change it.")
+        super().save(*args, **kwargs)
+
+    def delete(self, *args, **kwargs):
+        if not self.is_draft:
+            raise QuizLockedError(f"{self.code} is {self.status} and cannot be deleted.")
+        return super().delete(*args, **kwargs)
+
+
+class QuizPart(models.Model):
+    """Base for everything inside a quiz: it is frozen together with the quiz."""
+
+    class Meta:
+        abstract = True
+
+    def get_quiz(self):
+        raise NotImplementedError
+
+    def _check_unlocked(self):
+        quiz = self.get_quiz()
+        if quiz is not None and not quiz.is_draft:
+            raise QuizLockedError(f"{quiz.code} is {quiz.status}; make a new draft to change it.")
+
+    def save(self, *args, **kwargs):
+        self._check_unlocked()
+        super().save(*args, **kwargs)
+
+    def delete(self, *args, **kwargs):
+        self._check_unlocked()
+        return super().delete(*args, **kwargs)
+
+
+class Question(QuizPart):
     class Type(models.TextChoices):
         SINGLE = "single", "One answer"
         MULTI = "multi", "Several answers"
@@ -76,8 +121,11 @@ class Question(models.Model):
     def __str__(self):
         return self.code
 
+    def get_quiz(self):
+        return self.quiz
 
-class AnswerOption(models.Model):
+
+class AnswerOption(QuizPart):
     question = models.ForeignKey(Question, on_delete=models.CASCADE, related_name="options")
     code = models.SlugField(max_length=40)
     position = models.PositiveSmallIntegerField(default=0)
@@ -97,8 +145,11 @@ class AnswerOption(models.Model):
     def __str__(self):
         return self.code
 
+    def get_quiz(self):
+        return self.question.quiz
 
-class OptionEffect(models.Model):
+
+class OptionEffect(QuizPart):
     """What choosing an option does. The 'kind' decides what the target means."""
 
     class Kind(models.TextChoices):
@@ -130,6 +181,9 @@ class OptionEffect(models.Model):
     def __str__(self):
         return f"{self.kind} {self.target}"
 
+    def get_quiz(self):
+        return self.option.question.quiz
+
     def clean(self):
         if self.kind in self.NEEDS_WEIGHT and self.weight is None:
             raise ValidationError({"weight": f"A '{self.kind}' effect needs a weight."})
@@ -137,7 +191,7 @@ class OptionEffect(models.Model):
             raise ValidationError({"weight": f"A '{self.kind}' effect takes no weight."})
 
 
-class ResultRule(models.Model):
+class ResultRule(QuizPart):
     class Kind(models.TextChoices):
         BAND = "band", "Severity bands"
         TIE_BREAK = "tie_break", "Close calls"
@@ -156,3 +210,6 @@ class ResultRule(models.Model):
 
     def __str__(self):
         return f"{self.quiz.code}: {self.kind}"
+
+    def get_quiz(self):
+        return self.quiz

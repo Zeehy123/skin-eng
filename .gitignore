@@ -8,6 +8,4 @@ db.sqlite3
 node_modules/
 dist/
 .idea/
-
-# Each line keeps something out of Git:
-#  the virtual environment (rebuildable), Python cache files, .env (secrets must never be committed), the local database, test and linter caches, and frontend build output.
+*.egg-info/

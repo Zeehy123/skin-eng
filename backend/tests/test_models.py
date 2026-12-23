@@ -1,10 +1,12 @@
 import pytest
 from django.core.exceptions import ValidationError
 from django.db import IntegrityError, transaction
+
 from apps.catalogue.models import ProductIngredient
-from apps.knowledge.models import CautionGroup, Concern, Concerningingredient, Ingredient
+from apps.knowledge.models import CautionGroup, Concern, ConcernIngredient, Ingredient
 from apps.quizzes.models import AnswerOption, OptionEffect, Question, Quiz
-from .factories import make_ingredient, make_brand, make_product, make_quiz, make_skin, make_source
+
+from .factories import make_brand, make_ingredient, make_product, make_quiz, make_source
 
 pytestmark = pytest.mark.django_db
 
@@ -25,7 +27,7 @@ def test_caution_group_forms_must_be_real_forms():
 
 def test_concern_ingredient_priority_and_condition_are_checked():
     concern = Concern.objects.create(code="dehydration", name="Dehydration")
-    rule = Concerningingredient(
+    rule = ConcernIngredient(
         concern=concern,
         ingredient=make_ingredient(),
         source=make_source(),

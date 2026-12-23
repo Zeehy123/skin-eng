@@ -1,0 +1,7 @@
+-e ./engine
+Django>=5.2,<5.3
+djangorestframework>=3.16
+drf-spectacular>=0.28
+django-environ>=0.12
+django-cors-headers>=4.7
+psycopg[binary]>=3.2

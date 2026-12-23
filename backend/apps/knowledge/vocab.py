@@ -1,4 +1,5 @@
-# since they change they stay in the code
+"""Vocabularies that change rarely, so they live in code rather than in the database."""
+
 FORMS = ["gel", "cream", "foaming", "lotion", "milk", "oil"]
 
 FUNCTIONS = [

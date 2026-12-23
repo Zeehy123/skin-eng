@@ -1,0 +1,325 @@
+{
+  "checked": "2026-12-23",
+  "note": "Only ingredients the engine has rules for are listed. Check each against the pack label.",
+  "products": [
+    {
+      "code": "cerave_hydrating_cleanser",
+      "name": "CeraVe Hydrating Cleanser",
+      "step": "cleanser",
+      "form": "cream",
+      "skin_types": [
+        "normal",
+        "dry",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "glycerin",
+        "ceramides",
+        "hyaluronic_acid",
+        "glyceryl_stearate",
+        "phenoxyethanol"
+      ],
+      "buy_url": ""
+    },
+    {
+      "code": "ordinary_ha_b5",
+      "name": "The Ordinary Hyaluronic Acid 2% + B5",
+      "step": "hydrating_serum",
+      "form": "gel",
+      "skin_types": [
+        "normal",
+        "dry",
+        "oily",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "hyaluronic_acid",
+        "panthenol",
+        "glycerin",
+        "phenoxyethanol"
+      ],
+      "buy_url": "https://theordinary.com/en-in/hyaluronic-acid-2-b5-serum-100425.html"
+    },
+    {
+      "code": "ordinary_niacinamide",
+      "name": "The Ordinary Niacinamide 10% + Zinc 1%",
+      "step": "treatment_serum",
+      "form": "gel",
+      "skin_types": [
+        "normal",
+        "dry",
+        "oily",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "niacinamide",
+        "phenoxyethanol"
+      ],
+      "buy_url": ""
+    },
+    {
+      "code": "ordinary_azelaic",
+      "name": "The Ordinary Azelaic Acid Suspension 10%",
+      "step": "treatment_serum",
+      "form": "cream",
+      "skin_types": [
+        "normal",
+        "combination",
+        "oily"
+      ],
+      "ingredients": [
+        "water",
+        "azelaic_acid",
+        "phenoxyethanol"
+      ],
+      "buy_url": ""
+    },
+    {
+      "code": "cerave_cream",
+      "name": "CeraVe Moisturising Cream",
+      "step": "moisturiser",
+      "form": "cream",
+      "skin_types": [
+        "normal",
+        "dry"
+      ],
+      "ingredients": [
+        "water",
+        "glycerin",
+        "ceramides",
+        "hyaluronic_acid",
+        "phenoxyethanol"
+      ],
+      "buy_url": ""
+    },
+    {
+      "code": "cerave_pm",
+      "name": "CeraVe PM Facial Moisturising Lotion",
+      "step": "moisturiser",
+      "form": "lotion",
+      "skin_types": [
+        "normal",
+        "oily",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "glycerin",
+        "niacinamide",
+        "ceramides",
+        "hyaluronic_acid",
+        "phenoxyethanol"
+      ],
+      "buy_url": "https://cerave.ca/our-products/moisturizers/pm-facial-moisturizing-lotion"
+    },
+    {
+      "code": "cerave_mineral_spf30",
+      "name": "CeraVe Hydrating Mineral Sunscreen SPF 30 (face)",
+      "step": "sunscreen",
+      "form": "lotion",
+      "skin_types": [
+        "normal",
+        "dry",
+        "oily",
+        "combination"
+      ],
+      "ingredients": [
+        "zinc_oxide",
+        "water",
+        "glycerin",
+        "niacinamide",
+        "ceramides",
+        "phenoxyethanol"
+      ],
+      "buy_url": "https://www.cerave.com/sunscreen/face/hydrating-sunscreen-face-lotion-spf-30"
+    },
+    {
+      "code": "cetaphil_gentle_cleanser",
+      "name": "Cetaphil Gentle Skin Cleanser",
+      "step": "cleanser",
+      "form": "cream",
+      "skin_types": [
+        "normal",
+        "dry",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "glycerin",
+        "panthenol",
+        "niacinamide"
+      ],
+      "buy_url": "https://www.cetaphil.com/us/products/gentle-skin-cleanser"
+    },
+    {
+      "code": "cerave_foaming_cleanser",
+      "name": "CeraVe Foaming Cleanser",
+      "step": "cleanser",
+      "form": "foaming",
+      "skin_types": [
+        "normal",
+        "oily",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "glycerin",
+        "niacinamide",
+        "ceramides",
+        "hyaluronic_acid"
+      ],
+      "buy_url": ""
+    },
+    {
+      "code": "inkey_ha",
+      "name": "The INKEY List Hyaluronic Acid Serum",
+      "step": "hydrating_serum",
+      "form": "gel",
+      "skin_types": [
+        "normal",
+        "dry",
+        "oily",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "glycerin",
+        "hyaluronic_acid"
+      ],
+      "buy_url": ""
+    },
+    {
+      "code": "inkey_niacinamide",
+      "name": "The INKEY List Niacinamide Serum",
+      "step": "treatment_serum",
+      "form": "gel",
+      "skin_types": [
+        "normal",
+        "dry",
+        "oily",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "niacinamide",
+        "glycerin",
+        "squalane",
+        "hyaluronic_acid",
+        "phenoxyethanol"
+      ],
+      "buy_url": ""
+    },
+    {
+      "code": "ff_hydrating_cleanser",
+      "name": "Face Facts Ceramide Hydrating Gentle Cleanser 400ml",
+      "step": "cleanser",
+      "form": "gel",
+      "skin_types": [
+        "normal",
+        "dry",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "cocamidopropyl_betaine",
+        "hyaluronic_acid",
+        "ceramides",
+        "glycerin",
+        "phenoxyethanol"
+      ],
+      "price_naira": 6950,
+      "buy_url": "https://beautybydaz.com/shop/face/face-facts-ceramide-hydrating-gentle-cleanser-400ml/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2023/07/Face-Facts-Ceramide-Hydrating-Gentle-Cleanser-400ml.jpeg"
+    },
+    {
+      "code": "ff_blemish_cleanser",
+      "name": "Face Facts Ceramide Blemish Foaming Cleanser 400ml",
+      "step": "cleanser",
+      "form": "foaming",
+      "skin_types": [
+        "normal",
+        "oily",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "cocamidopropyl_betaine",
+        "niacinamide",
+        "salicylic_acid",
+        "glycerin",
+        "ceramides",
+        "hyaluronic_acid",
+        "phenoxyethanol"
+      ],
+      "price_naira": 6950,
+      "buy_url": "https://beautybydaz.com/shop/face/facefacts-ceramide-blemish-clarifying-foaming-cleanser-400ml/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2023/08/blemishh.jpg"
+    },
+    {
+      "code": "ff_ceramide_serum",
+      "name": "Face Facts Ceramide Facial Serum 30ml",
+      "step": "hydrating_serum",
+      "form": "gel",
+      "skin_types": [
+        "normal",
+        "dry",
+        "oily",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "ceramides",
+        "panthenol",
+        "hyaluronic_acid"
+      ],
+      "price_naira": 3850,
+      "buy_url": "https://beautybydaz.com/shop/face/face-facts-barrier-repair-ceramide-serum-30ml/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2023/12/facefact-nourish.jpg"
+    },
+    {
+      "code": "ff_gel_cream",
+      "name": "Face Facts Ceramide Moisturising Gel Cream 50ml",
+      "step": "moisturiser",
+      "form": "gel",
+      "skin_types": [
+        "normal",
+        "dry",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "glycerin",
+        "ceramides",
+        "hyaluronic_acid",
+        "glyceryl_stearate",
+        "phenoxyethanol"
+      ],
+      "price_naira": 3500,
+      "buy_url": "https://beautybydaz.com/shop/face/moisturizers/face-facts-ceramide-moisturising-gel-cream-50ml/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2023/07/Ceramide_Moisturising_Gel_Cream_634543657c6bf.png"
+    },
+    {
+      "code": "boj_relief_sun",
+      "name": "Beauty of Joseon Relief Sun SPF 50+",
+      "step": "sunscreen",
+      "form": "cream",
+      "skin_types": [
+        "normal",
+        "dry",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "niacinamide",
+        "chemical_uv_filters",
+        "glycerin"
+      ],
+      "price_naira": 13500,
+      "buy_url": "https://beautybydaz.com/shop/face/sunscreens/beauty-of-joseon-rice-probiotics-relief-sunscreen/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2023/07/BOJ-SPF.jpeg"
+    }
+  ]
+}

@@ -1,10 +1,11 @@
 from django.contrib import admin
+
 from .models import (
     AdviceTip,
     CautionGroup,
     CautionRule,
     Concern,
-    Concerningingredient,
+    ConcernIngredient,
     Flag,
     Ingredient,
     RoutineTemplate,
@@ -54,15 +55,16 @@ class CautionGroupAdmin(admin.ModelAdmin):
 
 @admin.register(CautionRule)
 class CautionRuleAdmin(admin.ModelAdmin):
-    list_display = ("group", "level", "reason", "needs_review")
+    list_display = ("position", "group", "level", "reason", "needs_review")
+    list_display_links = ("group",)
     list_filter = ("level", "needs_review", "group")
 
 
 class ConcernIngredientInline(admin.TabularInline):
-    model = Concerningingredient
+    model = ConcernIngredient
     extra = 0
     show_change_link = True
-    fields = ("ingredient", "effect", "priority", "needs_review", "source")
+    fields = ("position", "ingredient", "effect", "priority", "needs_review", "source")
 
 
 @admin.register(Concern)
@@ -74,16 +76,18 @@ class ConcernAdmin(admin.ModelAdmin):
     inlines = [ConcernIngredientInline]
 
 
-@admin.register(Concerningingredient)
+@admin.register(ConcernIngredient)
 class ConcernIngredientAdmin(admin.ModelAdmin):
-    list_display = ("concern", "effect", "ingredient", "priority", "needs_review")
+    list_display = ("position", "concern", "effect", "ingredient", "priority", "needs_review")
+    list_display_links = ("ingredient",)
     list_filter = ("concern", "effect", "needs_review", "source")
     search_fields = ("ingredient__code", "ingredient__name", "reason")
 
 
 @admin.register(AdviceTip)
 class AdviceTipAdmin(admin.ModelAdmin):
-    list_display = ("code", "concern", "needs_review")
+    list_display = ("position", "code", "concern", "needs_review")
+    list_display_links = ("code",)
     list_filter = ("concern", "needs_review")
     search_fields = ("code", "text")
 
@@ -95,5 +99,5 @@ class RoutineTemplateStepInline(admin.TabularInline):
 
 @admin.register(RoutineTemplate)
 class RoutineTemplateAdmin(admin.ModelAdmin):
-    list_display = ("code", "priority", "note")
+    list_display = ("code", "priority", "position", "note")
     inlines = [RoutineTemplateStepInline]
