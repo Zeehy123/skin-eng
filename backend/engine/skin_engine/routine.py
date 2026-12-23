@@ -10,7 +10,7 @@ from .explain import explain_pick
 from .scoring import ProductScore, ScoringConfig, score_product
 from .snapshot import Snapshot
 
-MAX_ALTERNATIVES = 2
+MAX_ALTERNATIVES = 9
 
 
 @dataclass

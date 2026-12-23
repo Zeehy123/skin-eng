@@ -54,11 +54,11 @@ def test_alternatives_are_ranked_and_limited(snapshot, cases):
     assert [a.code for a in treatment.alternatives] == ["niacinamide_serum", "vitc_serum"]
 
 
-def test_only_two_alternatives_are_kept(snapshot, cases):
+def test_all_other_options_are_kept(snapshot, cases):
     eligible = ["niacinamide_serum", "vitc_serum", "azelaic_treatment", "retinol_serum"]
     _, _, steps = routine_for(snapshot, cases["B"], eligible)
     treatment = next(s for s in steps if s.step == "treatment_serum")
-    assert len(treatment.alternatives) == 2
+    assert len(treatment.alternatives) == 3
 
 
 def test_step_without_a_product_is_reported(snapshot, cases):

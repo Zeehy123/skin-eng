@@ -21,6 +21,14 @@ class Command(BaseCommand):
             raise CommandError("Run load_seed first.")
         path = settings.BASE_DIR / "seed" / "real_products.json"
         items = json.loads(path.read_text(encoding="utf-8"))["products"]
+        shop = path.with_name("shop_products.json")
+        if shop.exists():
+            seen = {p["buy_url"] for p in items}
+            extra = json.loads(shop.read_text(encoding="utf-8"))["products"]
+            items += [p for p in extra if p["buy_url"] not in seen]
+            codes = [p["code"] for p in items]
+            stale = Product.objects.filter(brand=brand, code__startswith="shop-")
+            stale.exclude(code__in=codes).delete()
         Product.objects.filter(brand=brand, fictional=True).delete()
         for p in items:
             product, _ = Product.objects.update_or_create(

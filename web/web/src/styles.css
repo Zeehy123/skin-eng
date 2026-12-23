@@ -103,13 +103,15 @@ input {
   padding: clamp(1.5rem, 6vw, 3rem);
 }
 
-.welcome-card::before {
+.welcome-card::after {
   position: absolute;
-  inset: 0 0 0 auto;
-  width: 48%;
-  background:
-    linear-gradient(90deg, var(--card) 0%, rgba(255, 253, 250, 0.65) 20%, transparent 62%),
-    url("/skin-portrait.svg") center right / contain no-repeat;
+  top: -4.5rem;
+  right: -3rem;
+  width: 12rem;
+  height: 12rem;
+  border: 1px solid rgba(200, 187, 170, 0.45);
+  border-radius: 50%;
+  box-shadow: 0 0 0 1.6rem rgba(200, 187, 170, 0.12), 0 0 0 3.2rem rgba(200, 187, 170, 0.08);
   content: "";
   pointer-events: none;
 }
@@ -518,11 +520,6 @@ details summary {
 
   .routine-total {
     font-size: 0.9rem;
-  }
-
-  .welcome-card::before {
-    width: 62%;
-    opacity: 0.42;
   }
 
   .row.spread {

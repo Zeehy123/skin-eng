@@ -1,0 +1,478 @@
+{
+  "products": [
+    {
+      "code": "shop-cosrx-advanced-snail-92-all-in-one-cream",
+      "name": "COSRX Moisturizer \u2013 Advanced Snail 92 Cream",
+      "step": "moisturiser",
+      "form": "cream",
+      "skin_types": [
+        "normal",
+        "dry",
+        "combination"
+      ],
+      "ingredients": [
+        "phenoxyethanol",
+        "hyaluronic_acid",
+        "panthenol",
+        "water"
+      ],
+      "price_naira": 14500,
+      "buy_url": "https://beautybydaz.com/shop/face/moisturizers/cosrx-advanced-snail-92-all-in-one-cream/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2023/07/Cosrx-Advanced-Snail-92-All-in-one-Cream.webp"
+    },
+    {
+      "code": "shop-face-facts-barrier-repair-ceramide-serum-30ml",
+      "name": "Buy FaceFacts Nourish + Restore Ceramide Facial Serum",
+      "step": "hydrating_serum",
+      "form": "cream",
+      "skin_types": [
+        "normal",
+        "dry"
+      ],
+      "ingredients": [
+        "water",
+        "ceramides",
+        "hyaluronic_acid",
+        "panthenol",
+        "fragrance",
+        "phenoxyethanol"
+      ],
+      "price_naira": 3850,
+      "buy_url": "https://beautybydaz.com/shop/face/face-facts-barrier-repair-ceramide-serum-30ml/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2023/12/facefact-nourish.jpg"
+    },
+    {
+      "code": "shop-skin-aqua-uv-moisture-gel-spf-50-2023-version",
+      "name": "Order Skin Aqua Uv Moisture Gel Spf 50",
+      "step": "sunscreen",
+      "form": "gel",
+      "skin_types": [
+        "normal",
+        "dry",
+        "oily",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "denatured_alcohol",
+        "chemical_uv_filters",
+        "hyaluronic_acid"
+      ],
+      "price_naira": 11500,
+      "buy_url": "https://beautybydaz.com/shop/face/sunscreens/skin-aqua-uv-moisture-gel-spf-50-2023-version/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2023/07/Skin-Aqua-Uv-Moisture-Gel-Spf-50-2024-Version-110G.jpg"
+    },
+    {
+      "code": "shop-face-facts-ceramide-hydrating-gentle-cleanser-400ml",
+      "name": "Facefacts Ceramide Hydrating Gentle Cleanser - 400ml",
+      "step": "cleanser",
+      "form": "cream",
+      "skin_types": [
+        "normal",
+        "dry",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "cocamidopropyl_betaine",
+        "hyaluronic_acid",
+        "ceramides",
+        "glycerin",
+        "phenoxyethanol"
+      ],
+      "price_naira": 6950,
+      "buy_url": "https://beautybydaz.com/shop/face/face-facts-ceramide-hydrating-gentle-cleanser-400ml/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2023/07/Face-Facts-Ceramide-Hydrating-Gentle-Cleanser-400ml.jpeg"
+    },
+    {
+      "code": "shop-face-facts-ceramide-moisturising-gel-cream-50ml",
+      "name": "Buy Facefacts Ceramide Moisturising Gel Cream",
+      "step": "moisturiser",
+      "form": "gel",
+      "skin_types": [
+        "normal",
+        "dry",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "glycerin",
+        "ceramides",
+        "hyaluronic_acid",
+        "glyceryl_stearate",
+        "phenoxyethanol"
+      ],
+      "price_naira": 3500,
+      "buy_url": "https://beautybydaz.com/shop/face/moisturizers/face-facts-ceramide-moisturising-gel-cream-50ml/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2023/07/Ceramide_Moisturising_Gel_Cream_634543657c6bf.png"
+    },
+    {
+      "code": "shop-nivea-sun-protect-water-gel-spf-50-pa-140g",
+      "name": "Buy NIVEA Sun Protect Water Gel SPF 50 in Lagos, Nigeria",
+      "step": "sunscreen",
+      "form": "gel",
+      "skin_types": [
+        "normal",
+        "dry",
+        "oily",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "denatured_alcohol",
+        "chemical_uv_filters",
+        "glycerin",
+        "glyceryl_stearate",
+        "phenoxyethanol",
+        "fragrance"
+      ],
+      "price_naira": 13850,
+      "buy_url": "https://beautybydaz.com/shop/face/sunscreens/nivea-sun-protect-water-gel-spf-50-pa-140g/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2023/07/NIVEA-Sun-Protect-Water-Gel-Moisturizing-Sunscreen-SPF50-PA-140g.jpg"
+    },
+    {
+      "code": "shop-simple-hydrating-light-moisturizer",
+      "name": "Simple Hydrating Light Moisturizer - 125ml",
+      "step": "moisturiser",
+      "form": "cream",
+      "skin_types": [
+        "normal",
+        "dry",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "glycerin",
+        "glyceryl_stearate",
+        "panthenol",
+        "phenoxyethanol"
+      ],
+      "price_naira": 4999,
+      "buy_url": "https://beautybydaz.com/shop/face/moisturizers/simple-hydrating-light-moisturizer/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2023/07/Simple-Hydrating-Light-Moisturizer.jpeg"
+    },
+    {
+      "code": "shop-cosrx-advanced-snail-96-mucin-power-essence",
+      "name": "Cosrx Advanced Snail 96 Mucin Power Essence",
+      "step": "hydrating_serum",
+      "form": "cream",
+      "skin_types": [
+        "normal",
+        "dry",
+        "oily",
+        "combination"
+      ],
+      "ingredients": [
+        "phenoxyethanol",
+        "hyaluronic_acid",
+        "panthenol"
+      ],
+      "price_naira": 13500,
+      "buy_url": "https://beautybydaz.com/shop/face/oils-serum/cosrx-advanced-snail-96-mucin-power-essence/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2023/07/Cosrx20snail20mucin20essence.jpg"
+    },
+    {
+      "code": "shop-facefacts-ceramide-foaming-cleanser-400ml",
+      "name": "Facefacts Ceramide Foaming Cleanser 400ml",
+      "step": "cleanser",
+      "form": "foaming",
+      "skin_types": [
+        "normal",
+        "oily",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "sodium_lauryl_sulfate",
+        "glycerin",
+        "cocamidopropyl_betaine",
+        "hyaluronic_acid",
+        "ceramides",
+        "niacinamide",
+        "phenoxyethanol"
+      ],
+      "price_naira": 6500,
+      "buy_url": "https://beautybydaz.com/shop/face/facefacts-ceramide-foaming-cleanser-400ml/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2023/08/foaming.png"
+    },
+    {
+      "code": "shop-simple-refreshing-face-wash-150ml",
+      "name": "Simple Kind To Skin Refreshing Facial Gel Wash - 150ml",
+      "step": "cleanser",
+      "form": "gel",
+      "skin_types": [
+        "normal",
+        "dry",
+        "oily"
+      ],
+      "ingredients": [
+        "water",
+        "cocamidopropyl_betaine",
+        "panthenol",
+        "phenoxyethanol"
+      ],
+      "price_naira": 4999,
+      "buy_url": "https://beautybydaz.com/shop/face/simple-refreshing-face-wash-150ml/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2023/07/51lV2Pem64L.jpg"
+    },
+    {
+      "code": "shop-dr-althea-345-relief-cream-50ml",
+      "name": "Dr Althea 345 Relief Cream 50ml",
+      "step": "moisturiser",
+      "form": "cream",
+      "skin_types": [
+        "oily",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "glycerin",
+        "niacinamide",
+        "panthenol",
+        "hyaluronic_acid",
+        "ceramides"
+      ],
+      "price_naira": 18500,
+      "buy_url": "https://beautybydaz.com/shop/face/moisturizers/dr-althea-345-relief-cream-50ml/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2024/12/Dr-althea-relief-cream.jpg"
+    },
+    {
+      "code": "shop-anua-niacinamide-10-tranexamin-acid-4-serum",
+      "name": "Anua Niacinamide 10% + TXA 4% Serum - 30ml",
+      "step": "treatment_serum",
+      "form": "cream",
+      "skin_types": [
+        "normal",
+        "oily",
+        "combination"
+      ],
+      "ingredients": [
+        "niacinamide",
+        "tranexamic_acid",
+        "ceramides",
+        "hyaluronic_acid"
+      ],
+      "price_naira": 17500,
+      "buy_url": "https://beautybydaz.com/shop/face/anua-niacinamide-10-tranexamin-acid-4-serum/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2024/06/images-2025-06-13T135851.366.jpeg"
+    },
+    {
+      "code": "shop-beauty-formulas-illuminating-serum-10-niacinamide-30ml",
+      "name": "Buy Beauty Formulas Illuminating Serum 10% Niacinamide",
+      "step": "treatment_serum",
+      "form": "cream",
+      "skin_types": [
+        "normal",
+        "oily",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "niacinamide",
+        "aloe",
+        "panthenol",
+        "phenoxyethanol"
+      ],
+      "price_naira": 3850,
+      "buy_url": "https://beautybydaz.com/shop/face/beauty-formulas-illuminating-serum-10-niacinamide-30ml/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2023/10/images-90.jpg"
+    },
+    {
+      "code": "shop-jumiso-snail-mucin-95-peptide-essence-140ml-4-73oz",
+      "name": "JUMISO Snail Mucin 95 + Peptide Essence - 140ml",
+      "step": "hydrating_serum",
+      "form": "cream",
+      "skin_types": [
+        "dry",
+        "oily",
+        "combination"
+      ],
+      "ingredients": [
+        "phenoxyethanol",
+        "water",
+        "hyaluronic_acid",
+        "panthenol"
+      ],
+      "price_naira": 13500,
+      "buy_url": "https://beautybydaz.com/shop/face/jumiso-snail-mucin-95-peptide-essence-140ml-4-73oz/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2023/11/jumiso-snail-essence-120ml.jpg"
+    },
+    {
+      "code": "shop-cosrx-salicylic-acid-cleanser",
+      "name": "Buy Cosrx Salicylic Acid Cleanser in Lagos",
+      "step": "cleanser",
+      "form": "cream",
+      "skin_types": [
+        "normal",
+        "dry",
+        "oily",
+        "combination"
+      ],
+      "ingredients": [
+        "glycerin",
+        "salicylic_acid",
+        "cocamidopropyl_betaine",
+        "fragrance",
+        "essential_oils"
+      ],
+      "price_naira": 9500,
+      "buy_url": "https://beautybydaz.com/shop/face/cosrx-salicylic-acid-cleanser/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2023/07/Cosrc20salicylic20acid20cleanser.jpg"
+    },
+    {
+      "code": "shop-nine-less-a-control-10-azelaic-acid-serum-30ml",
+      "name": "Shop the Nineless Azelaic Acid Serum Online",
+      "step": "treatment_serum",
+      "form": "cream",
+      "skin_types": [
+        "oily",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "azelaic_acid",
+        "niacinamide",
+        "panthenol",
+        "hyaluronic_acid"
+      ],
+      "price_naira": 12500,
+      "buy_url": "https://beautybydaz.com/shop/face/nine-less-a-control-10-azelaic-acid-serum-30ml/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2023/11/NINELESS-A-Control-10-Azelaic-Acid-Serum-\u2013-30ml.webp"
+    },
+    {
+      "code": "shop-face-facts-glow-resurface-lactic-acid-serum-30ml",
+      "name": "Shop Facefacts Glow & Resurface Lactic Acid Serum in Lagos",
+      "step": "treatment_serum",
+      "form": "cream",
+      "skin_types": [
+        "normal",
+        "dry",
+        "oily",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "lactic_acid",
+        "aloe",
+        "phenoxyethanol",
+        "panthenol",
+        "fragrance"
+      ],
+      "price_naira": 3200,
+      "buy_url": "https://beautybydaz.com/shop/face/oils-serum/face-facts-glow-resurface-lactic-acid-serum-30ml/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2023/07/Face-Facts-Glow-Resurface-Lactic-Acid-Serum-30ml.jpeg"
+    },
+    {
+      "code": "shop-facefacts-ceramide-blemish-clarifying-foaming-cleanser-400ml",
+      "name": "Buy Face Facts Ceramide Blemish Cleanser Online",
+      "step": "cleanser",
+      "form": "foaming",
+      "skin_types": [
+        "normal",
+        "oily",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "cocamidopropyl_betaine",
+        "niacinamide",
+        "salicylic_acid",
+        "glycerin",
+        "ceramides",
+        "hyaluronic_acid",
+        "phenoxyethanol"
+      ],
+      "price_naira": 6950,
+      "buy_url": "https://beautybydaz.com/shop/face/facefacts-ceramide-blemish-clarifying-foaming-cleanser-400ml/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2023/08/blemishh.jpg"
+    },
+    {
+      "code": "shop-face-facts-renew-radiance-retinol-serum-30ml",
+      "name": "Buy Authentic Facefacts Renew & Radiance Retinol Serum",
+      "step": "treatment_serum",
+      "form": "cream",
+      "skin_types": [
+        "normal",
+        "dry",
+        "oily",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "glycerin",
+        "retinol",
+        "panthenol",
+        "hyaluronic_acid",
+        "fragrance",
+        "phenoxyethanol"
+      ],
+      "price_naira": 3200,
+      "buy_url": "https://beautybydaz.com/shop/face/oils-serum/face-facts-renew-radiance-retinol-serum-30ml/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2023/07/facefacts-retinol-serum-1.jpg"
+    },
+    {
+      "code": "shop-missha-all-around-safe-block-aqua-sun-gel-sunscreen-spf-50-new-look",
+      "name": "Buy Missha All Around Safe Block Aqua Sun Gel",
+      "step": "sunscreen",
+      "form": "gel",
+      "skin_types": [
+        "normal",
+        "oily",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "chemical_uv_filters",
+        "hyaluronic_acid",
+        "glycerin",
+        "lactic_acid",
+        "fragrance"
+      ],
+      "price_naira": 9950,
+      "buy_url": "https://beautybydaz.com/shop/face/sunscreens/missha-all-around-safe-block-aqua-sun-gel-sunscreen-spf-50-new-look/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2023/07/7IOI7ZSE66Gc7KCd7Yq418.jpg"
+    },
+    {
+      "code": "shop-simple-replenishing-rich-moisturizer-4-2oz",
+      "name": "Shop Simple Replenishing Rich Moisturizer",
+      "step": "moisturiser",
+      "form": "cream",
+      "skin_types": [
+        "normal",
+        "dry",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "glycerin",
+        "glyceryl_stearate",
+        "panthenol",
+        "phenoxyethanol"
+      ],
+      "price_naira": 4999,
+      "buy_url": "https://beautybydaz.com/shop/face/moisturizers/simple-replenishing-rich-moisturizer-4-2oz/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2023/07/simple.jpg"
+    },
+    {
+      "code": "shop-simple-moisturizing-facial-wash-150ml",
+      "name": "Simple Kind To Skin Moisturizing Facial Wash - 150ml",
+      "step": "cleanser",
+      "form": "cream",
+      "skin_types": [
+        "normal",
+        "dry",
+        "combination"
+      ],
+      "ingredients": [
+        "water",
+        "sodium_lauryl_sulfate",
+        "cocamidopropyl_betaine",
+        "glycerin",
+        "panthenol"
+      ],
+      "price_naira": 4999,
+      "buy_url": "https://beautybydaz.com/shop/face/simple-moisturizing-facial-wash-150ml/",
+      "image_url": "https://beautybydaz.com/wp-content/uploads/2023/07/simple-moisturizing-facial-wash-.jpg"
+    }
+  ]
+}

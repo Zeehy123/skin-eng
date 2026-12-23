@@ -226,7 +226,7 @@ function StepCard({
           <ProductBlock pick={step.pick} currency={currency} />
           {step.alternatives.length > 0 && (
             <details>
-              <summary>Similar products</summary>
+              <summary>Similar products ({step.alternatives.length})</summary>
               {step.alternatives.map((pick) => (
                 <ProductBlock key={pick.code} pick={pick} currency={currency} compact />
               ))}
